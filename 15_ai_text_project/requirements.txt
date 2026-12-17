@@ -1,0 +1,7 @@
+gradio
+pandas
+python-dotenv
+requests
+spaces
+torch>=2.8
+transformers==5.14.1
