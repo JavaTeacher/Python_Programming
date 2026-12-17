@@ -1,0 +1,7 @@
+gradio
+pandas
+Pillow
+spaces
+torch>=2.8
+torchvision
+transformers==5.14.1
